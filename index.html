@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>under the fallen leaf</title>
+
+<style>
+  :root {
+    color-scheme: dark;
+    --background: #080a09;
+    --text: #bdc4b4;
+    --muted: #919b88;
+    --border: #394332;
+    --accent: #d0d9bd;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font: 15px/1.8 "Courier New", monospace;
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(
+      transparent 0,
+      transparent 3px,
+      rgba(0, 0, 0, .12) 4px
+    );
+  }
+
+  main {
+    max-width: 700px;
+    margin: 65px auto;
+    padding: 24px;
+  }
+
+  header, article {
+    border-bottom: 1px dotted var(--border);
+    padding-bottom: 28px;
+    margin-bottom: 40px;
+  }
+
+  h1, h2 {
+    font-weight: normal;
+    line-height: 1.4;
+  }
+
+  h1 { font-size: 25px; }
+  h2 { font-size: 19px; }
+
+  p { margin: 18px 0; }
+
+  .small, figcaption {
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 24px 0;
+  }
+
+  a { color: var(--accent); }
+
+  button {
+    background: #12180f;
+    color: var(--accent);
+    border: 1px solid #647155;
+    padding: 9px 12px;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+  }
+
+  button:hover { background: #20291b; }
+
+  button:focus-visible, a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 5px;
+  }
+
+  .translation {
+    border-left: 1px solid #647155;
+    padding-left: 18px;
+    margin-top: 24px;
+  }
+
+  [hidden] { display: none !important; }
+
+  figure { margin: 28px 0; }
+
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    background: #050705;
+  }
+
+  figcaption { margin-top: 10px; }
+
+  .connection {
+    border: 1px dashed var(--border);
+    padding: 18px;
+    margin-top: 25px;
+  }
+
+  .unfinished {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+
+  footer {
+    margin-top: 60px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  ::selection {
+    background: #c5cdb7;
+    color: #080a09;
+  }
+
+  @media (max-width: 500px) {
+    main { margin: 20px auto; padding: 20px; }
+    h1 { font-size: 21px; }
+  }
+</style>
+</head>
+
+<body>
+<main id="opening">
+  <header>
+    <p class="small">outbound / no return address</p>
+    <h1 lang="art-x-monokne">En feilla. En monokne.</h1>
+    <p>under the fallen leaf</p>
+
+    <p class="small">
+      author: Kael<br>
+      species: OKERTY<br>
+      present location: not home
+    </p>
+
+    <nav aria-label="Page sections">
+      <a href="#transmissions">transmissions</a>
+      <a href="#home">pictures of home</a>
+      <a href="#last">last transmission</a>
+    </nav>
+
+    <p class="small">
+      I have made a place for the words.<br>
+      I do not know if the place is correct.
+    </p>
+
+    <button id="translate-all" type="button" aria-pressed="false">
+      translate all to english
+    </button>
+  </header>
+
+  <noscript>
+    <style>
+      .translation[hidden] { display: block !important; }
+      button { display: none; }
+    </style>
+    <p>JavaScript is off. Both languages are shown.</p>
+  </noscript>
+
+  <section id="transmissions" aria-label="Transmissions">
+    <article>
+      <p class="small">001 / first successful transmission</p>
+      <h2 lang="art-x-monokne">Ein na reiken. Ein reiken rok.</h2>
+
+      <div lang="art-x-monokne">
+        <p>
+          Ein na reiken ko ein porto en haara,
+          ma ein reiken ein rok.
+          Ein anko reiken haara-orun tor kraken,
+          an ein sipa reika en oruma.
+          Se sipa an vela ein monokne,
+          ein na reiken, ma ein hassa sipa.
+          Orem, sipa tor reika-var en ein oroka.
+        </p>
+        <p>
+          Ein sipa en mora olor koren,
+          en haara-kora en halls.
+          Olor koren sola en ein sola-vela.
+          Ein loven? en fura an tala an keira auren.
+          Eina shara susta en tor olor boken.
+          Nu susta-kora en eina, ein reiken.
+          Ein ruma sipa monokne en haara
+          en morra.
+        </p>
+      </div>
+
+      <button
+        class="translate"
+        type="button"
+        aria-expanded="false"
+        aria-controls="english-001">
+        translate to english
+      </button>
+
+      <div class="translation" id="english-001" hidden>
+        <p class="small">english</p>
+        <p>I’m not sure how I got here but I’m sure that I am stuck. I have somehow figured out the most dominant species computational technology and am able to put my knowledge into the universe. If it even reaches my dimension I’m not sure but I must try. This seems like the most sure way to preserve my experience nevertheless. I’m writing this from the dark smelly corner of the area with all the buildings. This smelly corner is the only place I have been able to find solitude. I have made friends? with a furry specimen with a tail and pointed ears. We have shared sustenance from the large smelly boxes. It seems it is now dinner time for us. I will get back to telling my dimension about earth on the morrow.</p>
+      </div>
+    </article>
+
+    <article>
+      <p class="small">002 / identity</p>
+      <h2 lang="art-x-monokne">Ein Kael. Ein OKERTY.</h2>
+
+      <div lang="art-x-monokne">
+        <p>
+          Ein reika nu kora ein nama-sipa.
+          Ein nama Kael.
+          Ein OKERTY en monokne.
+          Ein reika-koren, reiken porto
+          en oruma-en-oruma, ko ein kraken na vara.
+          Na vela-var en milka,
+          ein kraken taka monokne arka
+          an porto arka en haara.
+          Ein nu na reiken ko.
+        </p>
+      </div>
+
+      <button
+        class="translate"
+        type="button"
+        aria-expanded="false"
+        aria-controls="english-002">
+        translate to english
+      </button>
+
+      <div class="translation" id="english-002" hidden>
+        <p class="small">english</p>
+        <p>I guess it is time I introduce myself. My name is Kael. I am an OKERTY from the monokne dimension. I was a scientist, studying interdimensional travel when my experiment failed. Instead of recording a video of the milky dimension my device took parts of the monokne dimension and sent it here. I’m still not sure what happened.</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="home" aria-labelledby="home-title">
+    <h2 id="home-title">pictures of home</h2>
+    <p class="small">
+      recovered from the device / some directions are missing
+    </p>
+
+    <figure>
+      <svg viewBox="0 0 640 300"
+           role="img"
+           aria-labelledby="leaf-title leaf-description">
+        <title id="leaf-title">The dimension underneath the fallen leaf</title>
+        <desc id="leaf-description">
+          An enormous dark leaf stretches above a black landscape.
+          Its veins converge over a narrow pale doorway.
+        </desc>
+        <rect width="640" height="300" fill="#080c09"/>
+        <path
+          d="M40 94 Q270 -25 599 58
+             Q505 199 282 205 Q115 194 40 94Z"
+          fill="#172219" stroke="#68735c"/>
+        <path
+          d="M58 98 Q295 118 570 67
+             M170 109 L132 62
+             M255 110 L220 35
+             M350 103 L342 33
+             M445 88 L463 43
+             M170 109 L149 157
+             M255 110 L246 190
+             M350 103 L379 179
+             M445 88 L489 137"
+          fill="none" stroke="#46533e"/>
+        <path
+          d="M0 270 Q160 217 315 265 T640 240 V300 H0Z"
+          fill="#101710"/>
+        <path
+          d="M312 270 V232 Q323 217 334 232 V270Z"
+          fill="#a7b094"/>
+        <path d="M323 241 V295" stroke="#050705" stroke-width="7"/>
+      </svg>
+      <figcaption>
+        01 / underneath the fallen leaf.
+        The opening used to know me.
+      </figcaption>
+    </figure>
+
+    <figure>
+      <svg viewBox="0 0 640 300"
+           role="img"
+           aria-labelledby="houses-title houses-description">
+        <title id="houses-title">Homes in Monokne</title>
+        <desc id="houses-description">
+          Five thin shadow towers descend from an overhead surface.
+          Pale slits mark their windows above a dark curved horizon.
+        </desc>
+        <rect width="640" height="300" fill="#060807"/>
+        <path d="M0 0 H640 V53 Q485 92 330 46 T0 68Z"
+              fill="#263025"/>
+        <g fill="#121b14" stroke="#56624f">
+          <path d="M76 59 H129 L116 230 H90Z"/>
+          <path d="M188 58 H230 L219 181 H200Z"/>
+          <path d="M292 48 H352 L339 255 H305Z"/>
+          <path d="M415 66 H457 L448 201 H425Z"/>
+          <path d="M518 68 H578 L562 238 H534Z"/>
+        </g>
+        <g stroke="#adb79b" stroke-width="3">
+          <path d="M98 112 H109 M96 153 H107"/>
+          <path d="M207 99 H217"/>
+          <path d="M316 111 H329 M314 170 H327"/>
+          <path d="M432 128 H443"/>
+          <path d="M543 119 H555 M541 183 H553"/>
+        </g>
+        <path d="M0 285 Q170 237 320 280 T640 263"
+              fill="none" stroke="#303c2d"/>
+      </svg>
+      <figcaption>
+        02 / where we lived.
+        We are not inside the shadows. We are the shadows.
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- New story content, separate from your original English. -->
+  <article id="last">
+    <p class="small">003 / timestamp unreadable</p>
+    <h2 lang="art-x-monokne">Luma en koren.</h2>
+
+    <div lang="art-x-monokne">
+      <p>
+        Fura na ruma.
+        Haara-orun en halls.
+        Haara-orun taka luma.
+        Ein en mora. Ein mora.
+        Luma na hassa vela ein.
+      </p>
+      <p>
+        Ein feilla en floor.
+        Ein sipa: porto. Porto.
+        Feilla na vara.
+      </p>
+      <p class="unfinished">Halls kara.
+Luma en koren.
+Orun sipa Kael.
+
+Ein na nama-sipa en orun.
+
+Ein vela tala en orun kara.
+Fura—
+
+</p>
+    </div>
+
+    <button
+      class="translate"
+      type="button"
+      aria-expanded="false"
+      aria-controls="english-003">
+      translate to english
+    </button>
+
+    <div class="translation" id="english-003" hidden>
+      <p class="small">english</p>
+      <p>
+        My friend has not returned.
+        There are humans outside.
+        They have brought a light.
+        I am hiding in the shadow. I am the shadow.
+        Please do not let the light find me.
+      </p>
+      <p>
+        I put a fallen leaf on the floor.
+        I told it to open. Open.
+        Nothing happened.
+      </p>
+      <p class="unfinished">The door is moving.
+Light in the corner.
+Someone said Kael.
+
+I never told them my name.
+
+I can see a tail in their hand.
+My friend—
+
+</p>
+    </div>
+  </article>
+
+  <div class="connection">
+    <p class="small">
+      transmission interrupted<br>
+      last contact: unknown<br>
+      author status: unknown
+    </p>
+    <button id="listen" type="button">listen for another transmission</button>
+    <p id="signal-status" class="small" role="status" aria-live="polite"></p>
+  </div>
+
+  <footer>
+    <p>
+      if this reaches monokne, leave the opening unlit.
+    </p>
+    <a href="#opening">return to the opening</a>
+  </footer>
+</main>
+
+<script>
+  const buttons = [...document.querySelectorAll(".translate")];
+  const translateAll = document.getElementById("translate-all");
+
+  function setTranslation(button, visible) {
+    const panel = document.getElementById(
+      button.getAttribute("aria-controls")
+    );
+
+    panel.hidden = !visible;
+    button.setAttribute("aria-expanded", String(visible));
+    button.textContent = visible
+      ? "hide english"
+      : "translate to english";
+  }
+
+  function updateGlobalButton() {
+    const allVisible = buttons.every(
+      button => button.getAttribute("aria-expanded") === "true"
+    );
+
+    translateAll.setAttribute("aria-pressed", String(allVisible));
+    translateAll.textContent = allVisible
+      ? "hide all english"
+      : "translate all to english";
+  }
+
+  buttons.forEach(button => {
+    button.addEventListener("click", () => {
+      const visible = button.getAttribute("aria-expanded") !== "true";
+      setTranslation(button, visible);
+      updateGlobalButton();
+    });
+  });
+
+  translateAll.addEventListener("click", () => {
+    const show = translateAll.getAttribute("aria-pressed") !== "true";
+    buttons.forEach(button => setTranslation(button, show));
+    updateGlobalButton();
+  });
+
+  // Fictional local interaction: no network requests are made.
+  const listen = document.getElementById("listen");
+  const signalStatus = document.getElementById("signal-status");
+
+  listen.addEventListener("click", () => {
+    listen.disabled = true;
+    signalStatus.textContent = "listening…";
+
+    window.setTimeout(() => {
+      signalStatus.textContent =
+        "no new transmission. the connection is still open.";
+      listen.disabled = false;
+    }, 2400);
+  });
+</script>
+</body>
+</html>
